@@ -1,5 +1,5 @@
 {
-  "verze": "0.4.6",
-  "poznamky": "Oprava chyb, ukazkova demo data s QR platbou, kontrola aktualizaci.",
+  "verze": "0.4.7",
+  "poznamky": "Zamčené záložky v Nastavení pro demo, automatická ukázková data s QR platbou, kontrola aktualizací jen pro plnou verzi.",
   "url": "https://github.com/Pokerista/aktualizace-studia-revize/releases/latest/download/Setup_RevizeStudio_DEMO.exe"
-} 
+}
